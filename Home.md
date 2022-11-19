@@ -1,0 +1,2 @@
+### Welcome to `Bill Gates - Your next Bill Management System` Wiki!
+Here is where we will document all of our application's quirks and method documentations, in case we decide to open it for future modifications. 
